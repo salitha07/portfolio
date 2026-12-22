@@ -2,7 +2,7 @@ const projects = [
   {
     number: '01',
     title: 'Secure RAG Assistant',
-    image: '/projects/secure-rag.png',
+    image: 'projects/secure-rag.png',
     imageAlt: 'Screenshot of the Secure RAG Assistant project.',
     description:
       'A full-stack Retrieval-Augmented Generation application that enables employees to query internal company documents through an intelligent chat interface. It processes PDF and text documents, creates vector embeddings, and securely retrieves relevant information using role-based access controls.',
@@ -36,7 +36,7 @@ const projects = [
   {
     number: '02',
     title: 'SecureScan',
-    image: '/projects/securescan.png',
+    image: 'projects/securescan.png',
     imageAlt: 'Screenshot of the SecureScan project.',
     description:
       'A full-stack network scanning application built with React, Spring Boot, and MySQL. Users can enter a domain or IP address and use Nmap to identify open ports, service states, detected services, and software versions.',
@@ -65,7 +65,7 @@ const projects = [
   {
     number: '03',
     title: 'PitchCut AI',
-    image: '/projects/pitchcut-ai.png',
+    image: 'projects/pitchcut-ai.png',
     imageAlt: 'Screenshot of the PitchCut AI project.',
     imageFit: 'contain',
     description:

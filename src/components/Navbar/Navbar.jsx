@@ -42,7 +42,7 @@ function ResumeLink({ mobile = false }) {
   return (
     <a
       className={mobile ? 'navbar__resume navbar__resume--mobile' : 'navbar__resume'}
-      href="/resume.pdf"
+      href={`${import.meta.env.BASE_URL}resume.pdf`}
       target="_blank"
       rel="noreferrer"
     >

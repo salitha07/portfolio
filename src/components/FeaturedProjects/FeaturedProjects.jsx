@@ -42,7 +42,7 @@ function ProjectImage({ project }) {
       ) : (
         <img
           className="project-card__image"
-          src={project.image}
+          src={`${import.meta.env.BASE_URL}${project.image}`}
           alt={project.imageAlt}
           loading="lazy"
           decoding="async"

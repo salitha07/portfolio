@@ -83,7 +83,7 @@ function WelcomeSection() {
           </a>
           <a
             className="welcome-section__secondary"
-            href="/resume.pdf"
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
             download="Salitha_Darshana_Resume.pdf"
           >
             Download CV
