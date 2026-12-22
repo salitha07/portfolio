@@ -1,0 +1,28 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.app__content {
+  flex: 1;
+}
+
+.app__home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: max(680px, calc(100svh - 110px));
+  scroll-margin-top: 120px;
+}
+
+.app__home .welcome-section {
+  flex: none;
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  .app__home {
+    min-height: calc(100svh - 80px);
+  }
+}
