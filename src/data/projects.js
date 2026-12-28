@@ -30,8 +30,8 @@ const projects = [
       'Argon2',
       'Docker',
     ],
-    githubUrl: null,
-    githubUrlPlaceholder: 'TODO: add Secure RAG Assistant GitHub repository URL',
+    githubUrl: 'https://github.com/salitha07/Secure-RAG-Assistant',
+    liveUrl: 'https://secure-rag-assistant.vercel.app/',
   },
   {
     number: '02',
@@ -59,8 +59,8 @@ const projects = [
       'Nmap',
       'BCrypt',
     ],
-    githubUrl: null,
-    githubUrlPlaceholder: 'TODO: add SecureScan GitHub repository URL',
+    githubUrl: 'https://github.com/salitha07/securescan',
+    liveUrl: 'https://securescan-theta.vercel.app/',
   },
   {
     number: '03',
@@ -89,8 +89,7 @@ const projects = [
       'Whisper',
       'Cloud Firestore',
     ],
-    githubUrl: null,
-    githubUrlPlaceholder: 'TODO: add PitchCut AI GitHub repository URL',
+    githubUrl: 'https://github.com/salitha07/pitchcut_Ai',
   },
 ]
 
